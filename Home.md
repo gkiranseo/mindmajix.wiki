@@ -15,7 +15,7 @@ This project is all about [Mindmajix](http://mindmajix.com). MindMajix.com is yo
 * [TFS Training](http://mindmajix.com/tfs-training)
 * [Oracle RAC Training](http://mindmajix.com/oracle-rac-training)
 
-## Course Highlights of MSBI Training:
+##Mindmajix Training Highlights:
 
 * LIVE Instructor-led Online Classes on weekdays and weekends.
 * 24x7 on-demand technical support for assignments, queries, quizzes, project, etc.
